@@ -1,0 +1,255 @@
+/* 전체 설정 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f7f7f7;
+    color: #171717;
+    font-family: Arial;
+}
+
+/* 헤더 */
+header {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin: 0;
+    color: #171717;
+    font-size: 18px;
+}
+
+/* 메인 */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+}
+
+/* 왼쪽 프로필 편집 */
+.editor {
+    width: 40%;
+    background: white;
+    border: 1px solid #dddddd;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* 오른쪽 실시간 미리보기 */
+.preview {
+    width: 60%;
+    background: white;
+    border: 1px solid #dddddd;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 15px;
+}
+
+/* 이미지 업로드 */
+.upload {
+    background: #fafafa;
+    border: 1px dashed #cccccc;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.upload label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.upload input {
+    max-width: 100%;
+}
+
+/* 편집 프로필 사진 */
+.edit {
+    text-align: center;
+    margin: 25px 0;
+}
+
+#photoEdit {
+    width: 180px;
+    height: 180px;
+    max-width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* 확대 축소 */
+.controls {
+    margin: 20px 0;
+}
+
+.controls label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+#photoZoom {
+    width: 100%;
+}
+
+/* 프로필 정보 입력 */
+.profile {
+    margin-top: 20px;
+}
+
+.profile label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.profile input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+/* 미리보기 카드 */
+.preview-cards {
+    display: flex;
+    gap: 15px;
+}
+
+.preview-card {
+    width: 50%;
+    background: #fafafa;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.preview-card h3 {
+    margin-top: 0;
+    font-size: 14px;
+}
+
+/* 큰 프로필 미리보기 */
+#bigPhoto {
+    display: block;
+    width: 100px;
+    height: 100px;
+    max-width: 100%;
+    margin: 15px auto;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.preview-card > p {
+    text-align: center;
+    font-size: 13px;
+}
+
+/* 친구 목록 미리보기 */
+.friend {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #eeeeee;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+#friendPhoto {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.friend p {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* 메신저 대화창 */
+.chat {
+    margin-top: 15px;
+    background: #fafafa;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.chat h3 {
+    margin-top: 0;
+    font-size: 14px;
+}
+
+/* 왼쪽 메시지 */
+.message {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#chatPhoto {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.message p {
+    background: #eeeeee;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+/* 오른쪽 메시지 */
+.chat > p {
+    width: 45%;
+    margin: 10px 0 0 auto;
+    background: #222222;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+/* 하단 초기화 버튼 */
+footer {
+    text-align: center;
+    margin: 25px 0;
+}
+
+#resetBtn {
+    background: #222222;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 35px;
+    cursor: pointer;
+}
+
+#resetBtn:hover {
+    background: #555555;
+}
