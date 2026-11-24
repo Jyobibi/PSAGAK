@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -16,7 +17,7 @@
     </header>
 
     <main>
-        <!-- 좌측 프로필 업로드 하고 편집하는 영역 -->
+        <!-- 좌측 프로필 업로드하고 편집하는 영역 -->
         <section class="editor">
             <h2> 프로필 편집 </h2>
 
@@ -28,7 +29,7 @@
             <div class="edit">
                 <img id="photoEdit" src="image/jungwoo.jpeg" alt="프로필 사진">
             </div>
-            
+
             <div class="controls">
                 <label for="photoZoom">확대 - 축소</label>
                 <input type="range" id="photoZoom" min="50" max="150" value="100" step="10">
@@ -39,7 +40,7 @@
                 <input type="text" id="profileName" placeholder="수빈">
 
                 <label for="profileMessage">상태 메시지</label>
-                <input type="text" id="profileMessage" placeholder="정우야 잘생겼어">
+                <input type="text" id="profileMessage" placeholder="오복이 귀엽다">
             </div>
         </section>
 
@@ -50,15 +51,18 @@
             <div class="preview-cards">
                 <div class="preview-card">
                     <h3> 프로필 미리보기 </h3>
-                    <img id="bigPhoto" src="image/jungwoo.jpeg" alt="큰 프로필">
-                    <p id="profileName">프로필 이름</p>
+                    <img id="myPhoto" src="image/jungwoo.jpeg" alt="큰 프로필">
+                    <p id="myName">이름</p>
                 </div>
 
                 <div class="preview-card">
                     <h3> 친구 목록 미리보기 </h3>
                     <div class="friend">
                         <img id="friendPhoto" src="image/jungwoo.jpeg" alt="친구 프로필">
-                        <p id="friendName">프로필 이름</p>
+                        <div>
+                            <p id="friendName">이름</p>
+                            <p id="friendMessage">상태 메시지</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -68,7 +72,7 @@
 
                 <div class="message">
                     <img id="chatPhoto" src="image/jungwoo.jpeg" alt="대화 프로필">
-                    <p> 종강은 12월 14일이야 </p>
+                    <p> 종강은 12월 15일이야 </p>
                 </div>
                 <p> 거짓말 치지마 </p>
             </div>

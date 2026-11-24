@@ -1,3 +1,4 @@
+
 /* 전체 설정 */
 * {
     box-sizing: border-box;
@@ -87,15 +88,16 @@ h3 {
 
 /* 편집 프로필 사진 */
 .edit {
-    text-align: center;
-    margin: 25px 0;
+    width: 180px;
+    height: 180px;
+    margin: 25px auto;
+    border-radius: 50%;
+    overflow: hidden;
 }
 
 #photoEdit {
-    width: 180px;
-    height: 180px;
-    max-width: 100%;
-    border-radius: 50%;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
 }
 
@@ -152,7 +154,7 @@ h3 {
 }
 
 /* 큰 프로필 미리보기 */
-#bigPhoto {
+#myPhoto {
     display: block;
     width: 100px;
     height: 100px;
@@ -187,6 +189,13 @@ h3 {
 .friend p {
     margin: 0;
     font-size: 13px;
+}
+
+/* 친구 목록 상태 메시지 */
+#friendMessage {
+    color: #888888;
+    font-size: 12px;
+    margin-top: 5px;
 }
 
 /* 메신저 대화창 */
@@ -241,7 +250,7 @@ footer {
     margin: 25px 0;
 }
 
-#resetBtn {
+#resetButton {
     background: #222222;
     color: white;
     border: none;
@@ -250,6 +259,6 @@ footer {
     cursor: pointer;
 }
 
-#resetBtn:hover {
+#resetButton:hover {
     background: #555555;
 }
