@@ -32,7 +32,13 @@
 
             <div class="controls">
                 <label for="photoZoom">확대 - 축소</label>
-                <input type="range" id="photoZoom" min="50" max="150" value="100" step="10">
+                <input type="range" id="photoZoom" min="100" max="200" value="100" step="10">
+
+                <label for="photoX">좌우 위치</label>
+                <input type="range" id="photoX" min="-100" max="100" value="0" step="10">
+
+                <label for="photoY">상하 위치</label>
+                <input type="range" id="photoY" min="-100" max="100" value="0" step="10">
             </div>
 
             <div class="profile">
@@ -51,14 +57,22 @@
             <div class="preview-cards">
                 <div class="preview-card">
                     <h3> 프로필 미리보기 </h3>
-                    <img id="myPhoto" src="image/jungwoo.jpeg" alt="큰 프로필">
+
+                    <div class="myPhotoBox">
+                        <img id="myPhoto" src="image/jungwoo.jpeg" alt="큰 프로필">
+                    </div>
+
                     <p id="myName">이름</p>
                 </div>
 
                 <div class="preview-card">
                     <h3> 친구 목록 미리보기 </h3>
+
                     <div class="friend">
-                        <img id="friendPhoto" src="image/jungwoo.jpeg" alt="친구 프로필">
+                        <div class="friendPhotoBox">
+                            <img id="friendPhoto" src="image/jungwoo.jpeg" alt="친구 프로필">
+                        </div>
+
                         <div>
                             <p id="friendName">이름</p>
                             <p id="friendMessage">상태 메시지</p>
@@ -71,16 +85,21 @@
                 <h3> 대화창 미리보기 </h3>
 
                 <div class="message">
-                    <img id="chatPhoto" src="image/jungwoo.jpeg" alt="대화 프로필">
+                    <div class="chatPhotoBox">
+                        <img id="chatPhoto" src="image/jungwoo.jpeg" alt="대화 프로필">
+                    </div>
+
                     <p> 종강은 12월 15일이야 </p>
                 </div>
+
                 <p> 거짓말 치지마 </p>
             </div>
         </section>
     </main>
 
     <footer>
-        <button id="resetButton"> 초기화 </button>
+        <button id="resetButton">초기화</button>
+        <button id="saveButton">이미지 저장</button>
     </footer>
 </body>
 </html>

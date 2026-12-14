@@ -50,15 +50,7 @@ main {
     padding: 20px;
 }
 
-/* 오른쪽 실시간 미리보기 */
-.preview {
-    width: 60%;
-    background: white;
-    border: 1px solid #dddddd;
-    border-radius: 15px;
-    padding: 20px;
-}
-
+/* 제목 */
 h2 {
     margin-top: 0;
     font-size: 20px;
@@ -96,22 +88,25 @@ h3 {
 }
 
 #photoEdit {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-/* 확대 축소 */
+/* 확대 축소 및 위치 조정 */
 .controls {
     margin: 20px 0;
 }
 
 .controls label {
     display: block;
+    margin-top: 15px;
     margin-bottom: 10px;
+    font-size: 14px;
 }
 
-#photoZoom {
+.controls input {
     width: 100%;
 }
 
@@ -134,6 +129,15 @@ h3 {
     border-radius: 8px;
 }
 
+/* 오른쪽 실시간 미리보기 */
+.preview {
+    width: 60%;
+    background: white;
+    border: 1px solid #dddddd;
+    border-radius: 15px;
+    padding: 20px;
+}
+
 /* 미리보기 카드 */
 .preview-cards {
     display: flex;
@@ -154,17 +158,22 @@ h3 {
 }
 
 /* 큰 프로필 미리보기 */
-#myPhoto {
-    display: block;
+.myPhotoBox {
     width: 100px;
     height: 100px;
-    max-width: 100%;
     margin: 15px auto;
     border-radius: 50%;
+    overflow: hidden;
+}
+
+#myPhoto {
+    display: block;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
 }
 
-.preview-card > p {
+#myName {
     text-align: center;
     font-size: 13px;
 }
@@ -179,10 +188,18 @@ h3 {
     padding: 10px;
 }
 
-#friendPhoto {
+.friendPhotoBox {
     width: 40px;
     height: 40px;
     border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+#friendPhoto {
+    display: block;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
 }
 
@@ -191,7 +208,6 @@ h3 {
     font-size: 13px;
 }
 
-/* 친구 목록 상태 메시지 */
 #friendMessage {
     color: #888888;
     font-size: 12px;
@@ -219,10 +235,18 @@ h3 {
     gap: 10px;
 }
 
-#chatPhoto {
+.chatPhotoBox {
     width: 35px;
     height: 35px;
     border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+#chatPhoto {
+    display: block;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
 }
 
@@ -244,21 +268,23 @@ h3 {
     font-size: 13px;
 }
 
-/* 하단 초기화 버튼 */
+/* 초기화 및 저장 버튼 */
 footer {
     text-align: center;
     margin: 25px 0;
 }
 
-#resetButton {
+footer button {
     background: #222222;
     color: white;
     border: none;
     border-radius: 20px;
     padding: 12px 35px;
+    margin: 0 5px;
     cursor: pointer;
 }
 
-#resetButton:hover {
+footer button:hover {
     background: #555555;
 }
+
