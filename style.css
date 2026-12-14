@@ -110,6 +110,27 @@ h3 {
     width: 100%;
 }
 
+/* 얼굴 자동 맞춤 버튼 */
+#faceButton {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #444444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#faceButton:hover {
+    background: #666666;
+}
+
+#faceButton:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
 /* 프로필 정보 입력 */
 .profile {
     margin-top: 20px;
